@@ -1,0 +1,11 @@
+{
+  "name": "email-validator-function",
+  "version": "1.0.0",
+  "description": "Standalone Node.js function to validate comma-separated email addresses",
+  "main": "src/emailValidator.js",
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "author": "Mangala Karunarathne",
+  "license": "MIT"
+}
