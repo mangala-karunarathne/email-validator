@@ -1,15 +1,18 @@
-const validateEmails = require('../src/emailValidator');
+const { validateEmails } = require("../src/index");
 
-// Test cases
-const tests = [
-    "test@example.com",
-    "test@example.com, hello@world.com",
-    "test@example.com,invalid-email",
-    "",
-    "2",
-    "user@domain.com, user2@domain.co.in"
-];
+(async () => {
+  console.log(
+    "Email Validation Result1:",
+    await validateEmails("user1@example.com,invalid-email")
+  );
 
-tests.forEach((input) => {
-    console.log(`Input: "${input}" =>`, validateEmails(input));
-});
+  console.log(
+    "Email Validation Result2:",
+    await validateEmails("user1@example.com,user2@example.com")
+  );
+
+  console.log(
+    "Email Validation Result3:",
+    await validateEmails("invalid-email,user2@example.com")
+  );
+})();
